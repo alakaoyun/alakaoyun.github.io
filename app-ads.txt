@@ -1,2 +1,1 @@
-# AdMob hesabı açılınca aşağıdaki satır, AdMob panelindeki yayıncı kimliğiyle (pub-...) doldurulur.
-# google.com, pub-{{YAYINCI_KIMLIGI}}, DIRECT, f08c47fec0942fa0
+google.com, pub-1549752432276312, DIRECT, f08c47fec0942fa0
